@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071811">
+  <title>Christmas for You ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="night-sky" aria-hidden="true">
+    <div class="sky-glow"></div>
+    <canvas id="snow-canvas"></canvas>
+  </div>
+
+  <main>
+    <section class="welcome" id="welcome" aria-label="Bienvenida">
+      <div class="welcome-content">
+        <p class="eyebrow">Esta Navidad...</p>
+        <h1>Hay un pequeño detalle<br>esperándote, <em>Ani.</em></h1>
+        <p class="welcome-copy">Porque quería regalarte algo que fuera solamente nuestro.</p>
+        <button class="gift-button" id="discover-button" type="button">
+          <span>Descubrir mi regalo</span>
+          <span class="gift-button-detail" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <section class="experience" id="experience" aria-label="Christmas for You">
+      <header class="experience-header">
+        <p>For Ani, with all my love</p>
+        <h2>Christmas <span>for You</span> <b aria-hidden="true">❤️</b></h2>
+      </header>
+
+      <div class="experience-layout">
+        <aside class="side-note" aria-label="Dedicatoria">
+          <span class="side-note-line"></span>
+          <p>Para Ani,<br>con todo mi amor.</p>
+        </aside>
+
+        <div class="tree-stage">
+          <div class="tree-halo" aria-hidden="true"></div>
+          <div class="tree" id="tree" role="img" aria-label="Árbol de Navidad decorado con nuestros recuerdos">
+            <div class="star" aria-hidden="true">
+              <div class="star-rays"></div>
+            </div>
+            <div class="tree-crown" id="tree-crown"></div>
+            <div class="garland garland-one"></div>
+            <div class="garland garland-two"></div>
+            <div class="garland garland-three"></div>
+            <div class="ornaments" id="ornaments"></div>
+            <div class="photo-ornaments" id="photo-ornaments"></div>
+            <div class="trunk" aria-hidden="true"></div>
+          </div>
+
+          <div class="gifts" aria-label="Regalos">
+            <button class="gift gift-one" type="button" data-message="Un recuerdo para siempre." aria-label="Abrir regalo: Un recuerdo para siempre">
+              <span class="gift-ribbon"></span><span class="gift-bow"></span>
+            </button>
+            <button class="gift gift-two" type="button" data-message="Mi lugar favorito siempre será contigo." aria-label="Abrir regalo: Mi lugar favorito siempre será contigo">
+              <span class="gift-ribbon"></span><span class="gift-bow"></span>
+            </button>
+            <button class="gift gift-three" type="button" data-message="Lo mejor todavía está por venir." aria-label="Abrir regalo: Lo mejor todavía está por venir">
+              <span class="gift-ribbon"></span><span class="gift-bow"></span>
+            </button>
+          </div>
+          <div class="gift-message" id="gift-message" role="status" aria-live="polite"></div>
+        </div>
+
+        <aside class="controls" aria-label="Controles">
+          <button class="light-toggle is-on" id="light-toggle" type="button" aria-label="Apagar luces" aria-pressed="true">
+            <span class="toggle-track"><span class="toggle-knob"></span></span>
+            <span class="toggle-label">Luces encendidas</span>
+          </button>
+        </aside>
+      </div>
+
+      <section class="letter-section" id="letter-section" aria-label="Carta navideña">
+        <p class="letter-invitation">Una pequeña carta para ti, mi amor.</p>
+        <button class="letter-button" id="open-letter" type="button">
+          <span>Abrir mi carta</span>
+        </button>
+      </section>
+    </section>
+  </main>
+
+  <div class="letter-overlay" id="letter-overlay" role="dialog" aria-modal="true" aria-label="Carta para Ani" aria-hidden="true">
+    <button class="letter-overlay-close" id="letter-overlay-close" type="button" aria-label="Cerrar carta">×</button>
+    <div class="letter-envelope" id="letter-envelope">
+      <div class="envelope-back"></div>
+      <div class="envelope-label" aria-hidden="true">Una carta para Ani<br><span>con todo mi amor</span><small>Toca el sello para abrir</small></div>
+      <article class="letter-paper" id="letter-paper">
+        <button class="close-letter" id="close-letter" type="button" aria-label="Cerrar carta">Cerrar <span aria-hidden="true">×</span></button>
+        <div class="letter-ornament" aria-hidden="true">✦</div>
+        <div class="letter-copy" id="letter-copy"></div>
+      </article>
+      <div class="envelope-pocket"></div>
+      <div class="envelope-flap"></div>
+      <svg class="envelope-flourish flourish-left" viewBox="0 0 80 80" aria-hidden="true">
+        <path d="M8 72C27 58 35 35 65 9M24 55C12 53 10 43 12 38C23 39 29 45 24 55ZM38 37C27 32 28 22 31 17C42 21 46 29 38 37ZM49 25C47 13 56 8 62 7C65 18 60 26 49 25Z"/>
+        <circle cx="18" cy="61" r="2"/><circle cx="27" cy="49" r="2"/>
+      </svg>
+      <svg class="envelope-flourish flourish-right" viewBox="0 0 80 80" aria-hidden="true">
+        <path d="M8 72C27 58 35 35 65 9M24 55C12 53 10 43 12 38C23 39 29 45 24 55ZM38 37C27 32 28 22 31 17C42 21 46 29 38 37ZM49 25C47 13 56 8 62 7C65 18 60 26 49 25Z"/>
+        <circle cx="18" cy="61" r="2"/><circle cx="27" cy="49" r="2"/>
+      </svg>
+      <button class="seal" id="open-letter-seal" type="button" aria-label="Abrir la carta"><span>♥</span></button>
+    </div>
+  </div>
+
+  <div class="photo-modal" id="photo-modal" role="dialog" aria-modal="true" aria-label="Fotografía ampliada" aria-hidden="true">
+    <button class="modal-close" id="modal-close" type="button" aria-label="Cerrar fotografía">×</button>
+    <figure>
+      <img id="modal-image" src="" alt="">
+      <figcaption id="modal-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
